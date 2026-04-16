@@ -5,11 +5,12 @@
 name: "libmpeg2"
 description: "Android fork of the libmpeg2 library."
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/ittiam-systems/libmpeg2.git"
+    version: "23b857ab6e0f7901e423c1b6f7ee25c67c5eea70"
+    closest_version: "v1.3.0"
   }
-  version: "v1.3.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2023
