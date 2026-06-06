@@ -9,6 +9,7 @@ package {
 
 cc_fuzz {
     name: "mpeg2_dec_fuzzer",
+    //TODO: b/485868924
     host_supported: true,
     srcs: [
         "mpeg2_dec_fuzzer.cpp",
